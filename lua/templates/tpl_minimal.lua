@@ -15,7 +15,7 @@ function lilka.draw()
     display.fill_screen(display.colors.black)
 
     display.set_cursor(20, 120)
-    display.set_text_color(display.colors.white)
+    display.set_text_color(display.color565(255, 255, 255))
     display.print("Hello, Lilka!")
 
     display.queue_draw()

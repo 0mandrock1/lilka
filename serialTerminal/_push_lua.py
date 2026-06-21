@@ -27,7 +27,7 @@ if not os.path.exists(FILE):
 with open(FILE, 'r', encoding='utf-8') as f:
     code = f.read()
 
-print(f"Відправляю {os.path.basename(FILE)} ({len(code)} байт) → {PORT}...")
+print(f"Відправляю {os.path.basename(FILE)} ({len(code)} байт) -> {PORT}...")
 
 s = serial.Serial(PORT, BAUD, timeout=2)
 time.sleep(0.3)

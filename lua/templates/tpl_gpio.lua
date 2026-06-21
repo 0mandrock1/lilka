@@ -53,7 +53,7 @@ function lilka.draw()
 
     display.set_text_size(3)
     display.set_cursor(10, 40)
-    display.set_text_color(display.colors.white)
+    display.set_text_color(display.color565(255, 255, 255))
     display.print(raw)
 
     display.set_text_size(2)

@@ -68,7 +68,7 @@ function lilka.draw()
     end
     display.print(net_st)
 
-    display.set_text_color(display.colors.white)
+    display.set_text_color(display.color565(255, 255, 255))
     for i, line in ipairs(log) do
         display.set_cursor(4, 20 + (i - 1) * 14)
         display.print(line)
